@@ -1,16 +1,31 @@
-// //// BLIND 75 //// //
 
+// //// REVISION //// //
 class Solution {
 public:
     int maxProfit(vector<int>& prices) {
-        int buy = INT_MAX, profit = 0;
-        for (int i = 0; i < prices.size(); i++) {
-            buy = min(buy, prices[i]);
+        int profit = 0;
+        int buy = prices[0];
+        for(int i = 1; i<prices.size(); i++){
+            // int currProfit = prices[i] - buy;
+            buy = min(prices[i], buy);
             profit = max(profit, prices[i] - buy);
         }
         return profit;
     }
 };
+// // //// BLIND 75 //// //
+
+// class Solution {
+// public:
+//     int maxProfit(vector<int>& prices) {
+//         int buy = INT_MAX, profit = 0;
+//         for (int i = 0; i < prices.size(); i++) {
+//             buy = min(buy, prices[i]);
+//             profit = max(profit, prices[i] - buy);
+//         }
+//         return profit;
+//     }
+// };
 
 // //// Revision via SDESheetChallenge //// //
 
