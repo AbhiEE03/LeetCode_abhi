@@ -1,23 +1,49 @@
-// //// CLEAN CODE //// //
+// //// REVISION //// //
+
 class Solution {
 public:
     vector<int> twoSum(vector<int>& nums, int target) {
         unordered_map<int, int> mpp;
+        // vector<int> ans;
 
-        for (int i = 0; i < nums.size(); i++) {
+        for(int i =0; i<nums.size(); i++){
+            // int curr = nums[i];
             int req = target - nums[i];
 
-            if (mpp.find(req) != mpp.end()) {
-                // ans.push_back(i, mpp[req]);
+            if(mpp.find(req) != mpp.end()){
+                // ans.push_back(); Not required directly return the answer
                 return {i, mpp[req]};
-
             }
 
             mpp[nums[i]] = i;
         }
-        return {-1, -1};
+        return {-1,-1};
     }
 };
+
+
+
+
+// // //// CLEAN CODE //// //
+// class Solution {
+// public:
+//     vector<int> twoSum(vector<int>& nums, int target) {
+//         unordered_map<int, int> mpp;
+
+//         for (int i = 0; i < nums.size(); i++) {
+//             int req = target - nums[i];
+
+//             if (mpp.find(req) != mpp.end()) {
+//                 // ans.push_back(i, mpp[req]);
+//                 return {i, mpp[req]};
+
+//             }
+
+//             mpp[nums[i]] = i;
+//         }
+//         return {-1, -1};
+//     }
+// };
 
 
 //  Correct but a bit cluttered //
