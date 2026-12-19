@@ -26,6 +26,8 @@ public:
 
                     // since the array is sorted equal vals would be sitting next to each other so better skip the eaxct values to avoid duplicate triplets
                     while (l < r && nums[l] == nums[l - 1]) l++;
+                    
+                    // Only l++ or r-- loop will do the work here but I did both because that will directly skip the values that are guaranteed to give wrong results.
                     while (l < r && nums[r] == nums[r + 1]) r--;
                 }
             }
