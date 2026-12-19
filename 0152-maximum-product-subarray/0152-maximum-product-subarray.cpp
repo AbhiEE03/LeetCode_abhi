@@ -23,6 +23,7 @@ public:
             if(prod == 0)
                 prod = 1;
         }
+        
         return maxi;
     }
 };
