@@ -1,3 +1,17 @@
+// //// DP / Modified Kadane's Algo //// //
+
+/*
+- Initialise currMax, currMin and maxi to first element
+- Calculate the subsequent prod and check if the subarray can be continued or needs 
+  to be restarted or the min value is gonna takeover then max spot(neg * neg)
+
+- While doing the comparison for currMax and currMin, store the max val in temp
+  so that updating it doesn't affect the calc of currMin
+
+- In the end calculate maxi 
+
+*/
+
 class Solution {
 public:
     int maxProduct(vector<int>& nums) {
@@ -24,6 +38,10 @@ public:
 
 
 // // REVISION -- Using Single Pass //
+
+// keep track of both pref and suffix within the same loop and take max of all three
+// reset whichever reaches 0 to 1
+
 // class Solution {
 // public:
 //     int maxProduct(vector<int>& nums) {
