@@ -1,3 +1,6 @@
+// XOR Trick- Sab chale jayenge to bachega kaun?? //
+//  TC: O(n), SC: O(1)
+
 class Solution {
 public:
     int missingNumber(vector<int>& nums) {
