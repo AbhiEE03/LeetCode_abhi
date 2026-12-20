@@ -1,10 +1,9 @@
 class Solution {
 public:
     int missingNumber(vector<int>& nums) {
-        int n = nums.size(), ans = n, a = 0;
+        int n = nums.size(), ans = n;
         for(int i = 0; i < n; i++){
-            ans ^= a^nums[i];
-            a++;
+            ans ^= i^nums[i];
         }
         return ans;
     }
