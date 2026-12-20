@@ -195,6 +195,7 @@ Check Out more on : https://leetcode.com/u/abhiee03/
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0169-majority-element](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0169-majority-element/) | Easy |
+| [0190-reverse-bits](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0190-reverse-bits/) | Easy |
 | [0191-number-of-1-bits](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0191-number-of-1-bits/) | Easy |
 | [0215-kth-largest-element-in-an-array](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0347-top-k-frequent-elements/) | Medium |
@@ -233,6 +234,7 @@ Check Out more on : https://leetcode.com/u/abhiee03/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0090-subsets-ii](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0090-subsets-ii/) | Medium |
+| [0190-reverse-bits](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0190-reverse-bits/) | Easy |
 | [0191-number-of-1-bits](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0191-number-of-1-bits/) | Easy |
 | [0268-missing-number](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0268-missing-number/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0287-find-the-duplicate-number/) | Medium |
