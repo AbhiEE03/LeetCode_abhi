@@ -8,12 +8,12 @@ public:
 
             // Check for sorted part 
             if(nums[l]<= nums[mid]){ //left sorted
-                if(nums[l]<=target && nums[mid]>=target) 
+                if(nums[l] <= target && nums[mid] > target) 
                     r=mid-1;
                 else 
                     l=mid+1;
             }else{ //right sorted
-                if(nums[r]>=target && nums[mid]<=target) 
+                if(nums[r] >= target && nums[mid] < target) 
                     l=mid+1;
                 else
                     r=mid-1;
