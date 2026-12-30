@@ -74,6 +74,7 @@ Check Out more on : https://leetcode.com/u/abhiee03/
 | [0053-maximum-subarray](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0053-maximum-subarray/) | Medium |
 | [0062-unique-paths](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0062-unique-paths/) | Medium |
 | [0063-unique-paths-ii](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0063-unique-paths-ii/) | Medium |
+| [0070-climbing-stairs](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0070-climbing-stairs/) | Easy |
 | [0118-pascals-triangle](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0118-pascals-triangle/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
@@ -125,6 +126,7 @@ Check Out more on : https://leetcode.com/u/abhiee03/
 | [0048-rotate-image](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0048-rotate-image/) | Medium |
 | [0050-powx-n](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0050-powx-n/) | Medium |
 | [0062-unique-paths](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0062-unique-paths/) | Medium |
+| [0070-climbing-stairs](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0070-climbing-stairs/) | Easy |
 | [0268-missing-number](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0268-missing-number/) | Easy |
 | [1922-count-good-numbers](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/1922-count-good-numbers/) | Medium |
 ## Recursion
@@ -503,4 +505,8 @@ Check Out more on : https://leetcode.com/u/abhiee03/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0022-generate-parentheses/) | Medium |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0070-climbing-stairs](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0070-climbing-stairs/) | Easy |
 <!---LeetCode Topics End-->
