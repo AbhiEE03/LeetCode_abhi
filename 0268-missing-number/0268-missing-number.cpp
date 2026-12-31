@@ -13,7 +13,7 @@ public:
 };
 
 
-// // Noob Method: Risk of Integer Overflow
+// // Noob Method: Risk of Integer Overflow if 1LL isn't used
 // class Solution {
 // public:
 //     int missingNumber(vector<int>& nums) {
