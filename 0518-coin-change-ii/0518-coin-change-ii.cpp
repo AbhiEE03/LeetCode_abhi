@@ -1,29 +1,5 @@
-class Solution {
-public:
-    int change(int amount, vector<int>& coins) {
-        int n = coins.size();
-
-        // dp[k] = no. of ways to make amount = k
-        // transition: dp[k] = summation of dp[(k-ci) i= 0 - n-1]
-        // dp[amount] = no. of ways to get amount
-
-        // Initialise every amount with ZERO ways
-        vector<unsigned int> dp(amount + 1, 0);
-
-        // Smallest subproblem
-        dp[0] = 1;
-
-        for (int j = 0; j < n; j++) {
-            for (int i = coins[j]; i <= amount; i++) {
-                    dp[i] = dp[i - coins[j]] + dp[i];
-            }
-        }
-        return dp[amount];
-    }
-};
-
-/*
 // //// 1D DP //// //
+// Cleaner // 
 class Solution {
 public:
     int change(int amount, vector<int>& coins) {
@@ -37,13 +13,44 @@ public:
 
         for(auto &coin : coins){
             for(int j=coin; j<=amount; j++){
-                dp[j] += dp[j-coin];
+                dp[j] = dp[j] + dp[j-coin];
             }
         }
 
         return dp[amount];
     }
 };
+
+
+// Similar to the above solution //
+// class Solution {
+// public:
+//     int change(int amount, vector<int>& coins) {
+//         int n = coins.size();
+
+//         // dp[k] = no. of ways to make amount = k
+//         // transition: dp[k] = dp[i] += dp[i - c] [i= 0 - n-1]
+//         // dp[amount] = no. of ways to get amount
+
+//         // Initialise every amount with ZERO ways
+//         vector<unsigned int> dp(amount + 1, 0);
+
+//         // Smallest subproblem
+//         dp[0] = 1;
+
+//         // Keeping the loops like this gives combinations as the question asked
+//         // If we interchange the loops then it'll give the permutations
+//         for (int j = 0; j < n; j++) {
+//             for (int i = coins[j]; i <= amount; i++) {
+//                     dp[i] = dp[i - coins[j]] + dp[i];
+//             }
+//         }
+//         return dp[amount];
+//     }
+// };
+
+/*
+
 
 */
 
