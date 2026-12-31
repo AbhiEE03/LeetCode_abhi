@@ -11,6 +11,8 @@ public:
         // Base Case 
         dp[0] = 1;
 
+        // Keeping the loops like this gives combinations as the question asked
+        // If we interchange the loops then it'll give the permutations
         for(auto &coin : coins){
             for(int j=coin; j<=amount; j++){
                 dp[j] = dp[j] + dp[j-coin];
@@ -38,8 +40,6 @@ public:
 //         // Smallest subproblem
 //         dp[0] = 1;
 
-//         // Keeping the loops like this gives combinations as the question asked
-//         // If we interchange the loops then it'll give the permutations
 //         for (int j = 0; j < n; j++) {
 //             for (int i = coins[j]; i <= amount; i++) {
 //                     dp[i] = dp[i - coins[j]] + dp[i];
