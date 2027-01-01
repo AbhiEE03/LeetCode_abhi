@@ -51,6 +51,7 @@ Check Out more on : https://leetcode.com/u/abhiee03/
 | [0239-sliding-window-maximum](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0268-missing-number](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0268-missing-number/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [0300-longest-increasing-subsequence](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0309-best-time-to-buy-and-sell-stock-with-cooldown/) | Medium |
 | [0322-coin-change](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0322-coin-change/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0347-top-k-frequent-elements/) | Medium |
@@ -84,6 +85,7 @@ Check Out more on : https://leetcode.com/u/abhiee03/
 | [0152-maximum-product-subarray](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0188-best-time-to-buy-and-sell-stock-iv/) | Hard |
 | [0213-house-robber-ii](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0213-house-robber-ii/) | Medium |
+| [0300-longest-increasing-subsequence](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0309-best-time-to-buy-and-sell-stock-with-cooldown/) | Medium |
 | [0322-coin-change](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0322-coin-change/) | Medium |
 | [0338-counting-bits](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0338-counting-bits/) | Easy |
@@ -231,6 +233,7 @@ Check Out more on : https://leetcode.com/u/abhiee03/
 | [0162-find-peak-element](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0162-find-peak-element/) | Medium |
 | [0268-missing-number](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0268-missing-number/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [0300-longest-increasing-subsequence](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0540-single-element-in-a-sorted-array](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0718-maximum-length-of-repeated-subarray/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/1631-path-with-minimum-effort/) | Medium |
@@ -511,4 +514,8 @@ Check Out more on : https://leetcode.com/u/abhiee03/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0070-climbing-stairs/) | Easy |
+## Longest Increasing Subsequence
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0300-longest-increasing-subsequence](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0300-longest-increasing-subsequence/) | Medium |
 <!---LeetCode Topics End-->
