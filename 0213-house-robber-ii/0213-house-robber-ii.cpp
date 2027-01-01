@@ -1,14 +1,14 @@
 class Solution {
 public:
     int rob_Circle(vector<int>& nums, int start, int end) {
-        int prev2 = 0, prev = 0;
+        int prev2H = 0, prevH = 0;
 
         for (int i = start; i < end + 1; i++) {
-            int curr = max(prev2 + nums[i], prev);
-            prev2 = prev;
-            prev = curr;
+            int curr = max(prev2H + nums[i], prevH);
+            prev2H = prevH;
+            prevH = curr;
         }
-        return prev;
+        return prevH;
     }
 
     int rob(vector<int>& nums) {
