@@ -1,3 +1,4 @@
+// Optimal Code is in the end try to understand that, the other two methods are same //
 class Solution {
 public:
     int longestCommonSubsequence(string text1, string text2) {
@@ -52,6 +53,7 @@ public:
 
 
 /*
+
 // Optimal Code Using prev and curr //
 class Solution {
 public:
