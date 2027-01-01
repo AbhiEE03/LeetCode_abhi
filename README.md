@@ -21,6 +21,7 @@ Check Out more on : https://leetcode.com/u/abhiee03/
 | [0048-rotate-image](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0048-rotate-image/) | Medium |
 | [0051-n-queens](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0051-n-queens/) | Hard |
 | [0053-maximum-subarray](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0053-maximum-subarray/) | Medium |
+| [0055-jump-game](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0055-jump-game/) | Medium |
 | [0056-merge-intervals](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0056-merge-intervals/) | Medium |
 | [0063-unique-paths-ii](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0063-unique-paths-ii/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0073-set-matrix-zeroes/) | Medium |
@@ -75,6 +76,7 @@ Check Out more on : https://leetcode.com/u/abhiee03/
 | [0005-longest-palindromic-substring](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0022-generate-parentheses](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0022-generate-parentheses/) | Medium |
 | [0053-maximum-subarray](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0053-maximum-subarray/) | Medium |
+| [0055-jump-game](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0055-jump-game/) | Medium |
 | [0062-unique-paths](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0062-unique-paths/) | Medium |
 | [0063-unique-paths-ii](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0063-unique-paths-ii/) | Medium |
 | [0070-climbing-stairs](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0070-climbing-stairs/) | Easy |
@@ -103,6 +105,7 @@ Check Out more on : https://leetcode.com/u/abhiee03/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0011-container-with-most-water/) | Medium |
+| [0055-jump-game](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0055-jump-game/) | Medium |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0455-assign-cookies](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0455-assign-cookies/) | Easy |
 | [0678-valid-parenthesis-string](https://github.com/AbhiEE03/LeetCode_abhi/tree/main/0678-valid-parenthesis-string/) | Medium |
